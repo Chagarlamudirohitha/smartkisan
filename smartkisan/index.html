@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SmartKisan - AI Crop Advisor</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+    <!-- PDF Generation Libraries -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf-autotable/3.5.23/jspdf.plugin.autotable.min.js"></script>
+    <style>
+      body {
+        font-family: 'Poppins', sans-serif;
+        background-color: #f0f4f8;
+      }
+      /* Hero section background */
+      .hero-bg {
+        background: linear-gradient(135deg, rgba(76,175,80,0.85), rgba(46,125,50,0.85)), 
+                    url('https://images.unsplash.com/photo-1499529112087-3cb3b73cec95?q=80&w=1974&auto=format&fit=crop');
+        background-size: cover;
+        background-position: center;
+      }
+      /* Typing animation effect */
+      .typing {
+        font-size: 3rem;
+        font-weight: 800;
+        color: white;
+        border-right: 3px solid #fff;
+        white-space: nowrap;
+        overflow: hidden;
+        width: 0;
+        margin: 0 auto; /* center horizontally */
+        animation: typing 3s steps(30, end) forwards, blink 0.75s step-end infinite;
+        text-shadow: 0 0 10px rgba(255,255,255,0.9), 
+                     0 0 20px rgba(76,175,80,0.9), 
+                     0 0 40px rgba(76,175,80,0.7);
+      }
+      @keyframes typing {
+        from { width: 0; }
+        to { width: 100%; }
+      }
+      @keyframes blink {
+        50% { border-color: transparent; }
+      }
+      /* Glow effect for feature cards */
+      .card-glow {
+        transition: all 0.3s ease;
+      }
+      .card-glow:hover {
+        transform: translateY(-8px);
+        box-shadow: 0 8px 25px rgba(76,175,80,0.35), 
+                    0 0 20px rgba(76,175,80,0.25);
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://aistudiocdn.com/react@^19.1.1/",
+    "react": "https://aistudiocdn.com/react@^19.1.1",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.1.1/",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.18.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="./index.tsx"></script>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>

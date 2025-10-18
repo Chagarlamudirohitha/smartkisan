@@ -1,0 +1,258 @@
+{
+  "header": {
+    "title": "SmartKisan",
+    "nav": "AI-Powered Crop Advisory"
+  },
+  "landing": {
+    "title": "SmartKisan",
+    "subtitle": "Empowering Farmers, Nurturing the Future.",
+    "button": "Get Started"
+  },
+  "dashboard": {
+    "heroSubtitle": "How can we empower your farming today?",
+    "welcomeMessages": [
+      "Welcome, Farmers!",
+      "स्वागत है किसान भाइयों!",
+      "కిసాన్ అన్నదాతలకు స్వాగతం!",
+      "விவசாயிகளுக்கு வரவேற்பு!",
+      "কৃষক ভাইদের স্বাগতম!",
+      "ખેડૂત મિત્રોનું સ્વાગત છે!",
+      "ಕೃಷಕರಿಗೆ ಸ್ವಾಗತ!",
+      "ਖੇਤੀਆਂ ਨੂੰ ਸੁਆਗਤ!",
+      "କୃଷକମାନଙ୍କୁ ସ୍ୱାଗତ!",
+      "स्वागत आहे शेतकरी बांधवांनो!"
+    ]
+  },
+  "features": {
+    "voiceAssistant": {
+      "title": "AI Voice Assistant",
+      "description": "Supports English, Hindi, Marathi, Bengali, and more."
+    },
+    "cropRecommendation": {
+      "title": "Crop Recommendation",
+      "description": "Get AI suggestions for the best crops for your land.",
+      "enterDetails": "Enter your farm's details for tailored recommendations.",
+      "location": "Location",
+      "locationPlaceholder": "e.g., Nashik, Maharashtra",
+      "useGPS": "Use GPS",
+      "season": "Season",
+      "selectSeason": "Select a season",
+      "seasons": {
+        "kharif": "Kharif (Monsoon)",
+        "rabi": "Rabi (Winter)",
+        "zaid": "Zaid (Summer)"
+      },
+      "soilType": "Soil Type",
+      "selectSoilType": "Select soil type",
+      "soilTypes": {
+        "loamy": "Loamy",
+        "clay": "Clay",
+        "sandy": "Sandy",
+        "silty": "Silty",
+        "alluvial": "Alluvial",
+        "black": "Black Soil",
+        "red": "Red Soil"
+      },
+      "landSize": "Land Size (in acres)",
+      "landSizePlaceholder": "e.g., 5.5",
+      "gettingRecommendations": "Getting Recommendations...",
+      "getRecommendations": "Get Recommendations",
+      "spinnerMessage": "Finding the best crops for you...",
+      "topRecommendations": "Top Recommendations:",
+      "reasoning": "Reasoning",
+      "yield": "Yield",
+      "profit": "Profit"
+    },
+    "pestDetection": {
+      "title": "Pest & Disease Detection",
+      "description": "Upload a photo to identify crop issues instantly.",
+      "instructions": "Upload a clear photo of the affected plant leaf or stem to get an instant diagnosis and treatment plan.",
+      "plantPreviewAlt": "Plant preview",
+      "removeImage": "Remove image",
+      "clickToUpload": "Click to upload an image",
+      "analyzing": "Analyzing...",
+      "analyzeButton": "Analyze Plant Health",
+      "viewLastResult": "View Last Result",
+      "spinnerMessage": "AI is inspecting your plant...",
+      "analysisResults": "Your Analysis Results:",
+      "downloadPDF": "Download PDF",
+      "analysisResult": "Analysis Result",
+      "organicTreatments": "Organic Treatments",
+      "chemicalTreatments": "Chemical Treatments",
+      "preventiveMeasures": "Preventive Measures",
+      "errors": {
+        "selectImageFirst": "Please select an image first.",
+        "failedToAnalyze": "Failed to analyze the image. Please try another one.",
+        "cannotAnalyzeOffline": "Cannot analyze new images offline. Connect to the internet or view the last saved analysis.",
+        "noSavedAnalysis": "No saved analysis found in offline storage."
+      },
+      "status": {
+        "online": "Online mode: showing live AI analysis.",
+        "offlineLatest": "Offline mode: showing last saved analysis."
+      }
+    },
+    "soilHealth": {
+      "title": "Soil Health Advisory",
+      "description": "Personalized fertilizer and soil improvement plans.",
+      "enterValues": "Enter your soil test values (from a Soil Health Card) to get a personalized plan.",
+      "nitrogen": "Nitrogen (N) kg/ha",
+      "nitrogenPlaceholder": "e.g., 50",
+      "phosphorus": "Phosphorus (P) kg/ha",
+      "phosphorusPlaceholder": "e.g., 25",
+      "potassium": "Potassium (K) kg/ha",
+      "potassiumPlaceholder": "e.g., 40",
+      "ph": "Soil pH",
+      "phPlaceholder": "e.g., 7.0",
+      "analyzing": "Analyzing Soil...",
+      "getAdvisory": "Get Soil Advisory",
+      "spinnerMessage": "Analyzing soil health...",
+      "soilAnalysis": "Soil Analysis",
+      "fertilizerSchedule": "Fertilizer Schedule",
+      "organicAlternatives": "Organic Alternatives",
+      "errors": {
+        "missingFields": "Please fill in all fields.",
+        "failedToGetAdvisory": "Failed to get soil advisory. Please check your values.",
+        "noOfflineData": "No offline data available. Please connect to the internet."
+      },
+      "status": {
+        "online": "Online mode: showing live AI advisory.",
+        "offlineLatest": "Offline mode: showing last saved advisory."
+      }
+    },
+    "weatherAlerts": {
+      "title": "Weather Alerts",
+      "description": "Hyperlocal forecasts and farming advisories.",
+      "intro": "Get a predictive advisory for the week ahead based on your crop’s stage.",
+      "locationLabel": "Your Location",
+      "locationPlaceholder": "Enter location or use GPS",
+      "useGPS": "Use GPS",
+      "cropTypeLabel": "Crop Type",
+      "cropTypePlaceholder": "e.g., Tomato, Wheat",
+      "cropStageLabel": "Current Crop Stage",
+      "selectCropStage": "Select crop stage",
+      "stages": {
+        "sowing": "Sowing/Planting",
+        "germination": "Germination/Vegetative",
+        "flowering": "Flowering",
+        "fruiting": "Fruiting/Maturity",
+        "harvesting": "Harvesting"
+      },
+      "additionalInfoLabel": "Additional Info (Optional)",
+      "additionalInfoPlaceholder": "e.g., Using drip irrigation, noticed some leaf yellowing",
+      "generatingAdvisory": "Generating Advisory...",
+      "getAdvisory": "Get Predictive Advisory",
+      "resultsTitle": "Your Advisory Results:",
+      "forecastTitle": "Predicted Weather for the Week",
+      "advisoryTitle": "Your 7-Day Farming Advisory",
+      "warningsTitle": "Urgent Warnings for the Week",
+      "downloadPDF": "Download PDF",
+      "errors": {
+        "geolocationNotSupported": "Geolocation is not supported by your browser.",
+        "couldNotDetermineLocation": "Could not determine location name.",
+        "couldNotGetLocation": "Could not get location. Please enter manually.",
+        "missingFields": "Please provide your location, crop type and stage.",
+        "failedToGetAdvisory": "Failed to get weather advisory. Please try again.",
+        "noOfflineData": "No offline data available. Please connect to the internet."
+      },
+      "status": {
+        "online": "Online mode: showing live AI advisory.",
+        "offlineLatest": "Offline mode: showing last saved advisory.",
+        "offlineFallback": "Offline mode: showing saved advisory."
+      }
+    },
+    "marketPrices": {
+      "title": "Market Prices",
+      "description": "Check real-time prices for your crops in nearby markets.",
+      "intro": "Get real-time market prices and profit estimates for your crops.",
+      "locationLabel": "Your Location",
+      "locationPlaceholder": "e.g., Pune, Maharashtra",
+      "useGPS": "Use GPS",
+      "cropLabel": "Crop Name",
+      "cropPlaceholder": "e.g., Onion",
+      "quantityLabel": "Quantity (in quintals)",
+      "quantityPlaceholder": "e.g., 20",
+      "qualityLabel": "Quality",
+      "qualities": {
+        "gradeA": "Grade A",
+        "gradeB": "Grade B",
+        "gradeC": "Grade C"
+      },
+      "transportAvailable": "Transport Available?",
+      "fetchingPrices": "Fetching Prices...",
+      "getPrices": "Get Market Prices",
+      "spinnerMessage": "Analyzing market data...",
+      "marketAnalysis": "Market Analysis for {{quantity}} quintals of {{crop}}:",
+      "bestOption": "BEST OPTION",
+      "lastUpdated": "Last Updated",
+      "pricePerQuintal": "Price / Quintal",
+      "priceTrend": "Price Trend",
+      "demand": "Demand",
+      "netProfit": "Est. Net Profit",
+      "trends": {
+        "rising": "Rising",
+        "falling": "Falling",
+        "stable": "Stable"
+      },
+      "recommendations": {
+        "sell": "Sell Now",
+        "hold": "Hold",
+        "transport": "Transport"
+      },
+      "errors": {
+        "geolocationNotSupported": "Geolocation is not supported by your browser.",
+        "couldNotDetermineLocation": "Could not determine location name.",
+        "couldNotGetLocation": "Could not get location. Please enter manually.",
+        "missingFields": "Please fill in location, crop, and quantity.",
+        "failedToFetch": "Failed to fetch market prices. Please try again.",
+        "noOfflineData": "No offline data available. Please connect to the internet."
+      },
+      "status": {
+        "online": "Online mode: showing live market analysis.",
+        "offlineLatest": "Offline mode: showing last saved market prices."
+      }
+    },
+    "farmingCalendar": {
+      "title": "Farming Calendar",
+      "description": "Get a personalized schedule for all your farming tasks.",
+      "intro": "Enter details about your farm to generate a personalized and resource-aware crop schedule.",
+      "cropName": "Crop Name",
+      "cropPlaceholder": "e.g., Wheat",
+      "sowingDate": "Sowing Date",
+      "landArea": "Land Area (acres)",
+      "landAreaPlaceholder": "e.g., 5",
+      "labor": "Labor Availability (workers)",
+      "laborPlaceholder": "e.g., 10",
+      "irrigation": "Irrigation Preference",
+      "fertilizerType": "Fertilizer Type",
+      "pestHistory": "Pest/Disease History (Optional)",
+      "pestHistoryPlaceholder": "e.g., Whitefly issues last season",
+      "generatingCalendar": "Generating Calendar...",
+      "generateCalendar": "Generate Smart Calendar",
+      "spinnerMessage": "Building your personalized crop calendar...",
+      "scheduleTitle": "Your Smart Schedule for {{crop}}:",
+      "downloadPDF": "Download PDF",
+      "critical": "CRITICAL",
+      "resourcesNeeded": "Resources Needed",
+      "irrigationOptions": {
+        "drip": "Drip Irrigation",
+        "sprinkler": "Sprinkler Irrigation",
+        "canal": "Canal/Flood Irrigation",
+        "rainfed": "Rain-fed"
+      },
+      "fertilizerOptions": {
+        "organic": "Organic (Compost, Manure)",
+        "chemical": "Chemical (Urea, DAP)",
+        "mixed": "Mixed"
+      },
+      "errors": {
+        "missingFields": "Please fill in all required fields.",
+        "failedToGenerate": "Failed to generate calendar. Please try again.",
+        "noOfflineData": "No offline data available."
+      },
+      "status": {
+        "online": "Calendar generated successfully.",
+        "offlineLatest": "Showing latest offline results."
+      }
+    }
+  }
+}
